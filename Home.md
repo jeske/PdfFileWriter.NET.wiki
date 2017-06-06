@@ -1,3 +1,2 @@
 
 * [[Platform Support]]
-* [[PDF Features]]
